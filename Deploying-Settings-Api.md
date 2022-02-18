@@ -1,5 +1,5 @@
 #### Deployment type
-On proimise - Ansible
+Cloud - Ansible
 
 #### Envars
 These are management by AWS secret Manager
