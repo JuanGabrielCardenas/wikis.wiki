@@ -40,16 +40,24 @@ ansible-playbook playbooks/aws_ec2/main.yml -i staging -e app_name=ec-settings-w
 
 Manual
 -------
-**Step 1**: Connect via ssh to the test machine like so:
+Deploy manually
+Follow the steps described following:
+
+**Step 1**: Connect via ssh to the test machine like so
 ~~~
 ssh ec2user@[ip here]
 ~~~
-**Step 2**: Once connected, run the following commands:
+
+**Step 3**: Execute the following command
 ~~~
-cd ec-licenses && sh deploy.sh [environment] api
+cd ec-settings
+sh deploy.sh [environment] workers:checker
+sh deploy.sh [environment] workers:migration-email-template
+sh deploy.sh [environment] workers:migration-user-notification-group
+sh deploy.sh [environment] workers:migration-employer-custom-notification
+sh deploy.sh [environment] workers:migration-employer-notification-setting
+sh deploy.sh [environment] workers:migration-employer-email-template
 ~~~
 
-IMPORTANT Replace the placeholder [environment] with the one of these options: staging, demo or production, based on the environment where you are performing the release.
-
-**Step 3**: Type your Github credentials (if needed) and wait for pm2 to reload.
-
+IMPORTANT
+Replace the placeholder [environment] with the one of these options: staging, demo or production, based on the environment where you are performing the release
