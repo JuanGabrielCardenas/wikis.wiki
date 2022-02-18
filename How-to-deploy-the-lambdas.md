@@ -11,45 +11,58 @@ Setup serverless with AWS credentials serverless `config credentials --provider 
 
 Production 
 ------
-**Step 1**: Go to [ec-deployment](https://github.com/cebroker/ec-deployments) project and within the root folder of the project run this command:
-
+**Step 1**: Pull git repository
 ~~~
-ansible-playbook playbooks/aws_ec2/main.yml -i production -e app_name=licenses_api -t deploy
+# For example: git checkout test
+git checkout ${stage}
+git pull
+~~~
+**Step 2**: Please go to ec-custom-notifications and run
+~~~
+npm i --save
+npm run install
 ~~~
 
-**Step 2**: Wait for Ansible to finish.
+**Step 3**: Deploy lambdas
+~~~
+npm run deploy:lambdas:prod
+~~~ 
 
 Demo
---
-**Step 1**: Go to [ec-deployment](https://github.com/cebroker/ec-deployments) project and within the root folder of the project run this command:
-
+______
+**Step 1**: Pull git repository
 ~~~
-ansible-playbook playbooks/aws_ec2/main.yml -i demo -e app_name=licenses_api -t deploy
+# For example: git checkout test
+git checkout demo
+git pull
+~~~
+**Step 2**: Please go to ec-custom-notifications and run
+~~~
+npm i --save
+npm run install
 ~~~
 
-**Step 2**: Wait for Ansible to finish.
+**Step 3**: Deploy lambdas
+~~~
+npm run deploy:lambdas:demo
+~~~ 
 
 Test
 --
-**Step 1**: Go to [ec-deployment](https://github.com/cebroker/ec-deployments) project and within the root folder of the project run this command:
-
+**Step 1**: Pull git repository
 ~~~
-ansible-playbook playbooks/aws_ec2/main.yml -i staging -e app_name=licenses_api -t deploy
+# For example: git checkout test
+git checkout test
+git pull
 ~~~
-
-
-Manual
--------
-**Step 1**: Connect via ssh to the test machine like so:
+**Step 2**: Please go to ec-custom-notifications and run
 ~~~
-ssh ec2user@[ip here]
-~~~
-**Step 2**: Once connected, run the following commands:
-~~~
-cd ec-licenses && sh deploy.sh [environment] api
+npm i --save
+npm run install
 ~~~
 
-IMPORTANT Replace the placeholder [environment] with the one of these options: staging, demo or production, based on the environment where you are performing the release.
-
-**Step 3**: Type your Github credentials (if needed) and wait for pm2 to reload.
+**Step 3**: Deploy lambdas
+~~~
+npm run deploy:lambdas:test
+~~~ 
 
