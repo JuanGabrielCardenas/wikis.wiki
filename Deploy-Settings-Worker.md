@@ -14,7 +14,7 @@ Production
 **Step 1**: Go to [ec-deployment](https://github.com/cebroker/ec-deployments) project and within the root folder of the project run this command:
 
 ~~~
-ansible-playbook playbooks/aws_ec2/main.yml -i production -e app_name=ec-settings-workers -t deploy
+ansible-playbook playbooks/aws_ec2/main.yml -i production -e app_name=settings-workers -t deploy
 ~~~
 
 **Step 2**: Wait for Ansible to finish.
@@ -24,7 +24,7 @@ Demo
 **Step 1**: Go to [ec-deployment](https://github.com/cebroker/ec-deployments) project and within the root folder of the project run this command:
 
 ~~~
-ansible-playbook playbooks/aws_ec2/main.yml -i demo -e app_name=ec-settings-workers -t deploy
+ansible-playbook playbooks/aws_ec2/main.yml -i demo -e app_name=settings-workers -t deploy
 ~~~
 
 **Step 2**: Wait for Ansible to finish.
@@ -34,7 +34,7 @@ Test
 **Step 1**: Go to [ec-deployment](https://github.com/cebroker/ec-deployments) project and within the root folder of the project run this command:
 
 ~~~
-ansible-playbook playbooks/aws_ec2/main.yml -i staging -e app_name=ec-settings-workers -t deploy
+ansible-playbook playbooks/aws_ec2/main.yml -i staging -e app_name=settings-workers -t deploy
 ~~~
 
 
