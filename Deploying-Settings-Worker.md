@@ -48,7 +48,7 @@ Follow the steps described following:
 ssh ec2user@[ip here]
 ~~~
 
-**Step 3**: Execute the following command
+**Step 2**: Execute the following command
 ~~~
 cd ec-settings
 sh deploy.sh [environment] workers:checker
