@@ -82,7 +82,7 @@ npm run deploy:lambdas:prod
 ~~~ 
 
 Demo
-______
+----
 **Step 1**: Pull git repository
 ~~~
 # For example: git checkout test
