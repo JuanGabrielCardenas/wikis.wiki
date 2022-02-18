@@ -1,5 +1,3 @@
-
-
 #### Deployment type
 Cloud - Ansible
 
