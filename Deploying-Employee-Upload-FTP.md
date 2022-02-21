@@ -6,7 +6,7 @@ Production
 
 **Step 1:** Navigate to this folder in AWS `evercheck-releasing-packages` 
  - Copy all the files in this folder:
- (Bukect) `**evercheck-releasing-packages\Production\09-21-2021\Licenses\EmployeeUploadFTP**`
+ (Bukect) `**evercheck-releasing-packages\Production\mm-dd-yyyy\Licenses\EmployeeUploadFTP**`
 
 **Step 2:** In the machines where the ProcessCustomFile process is running.
 - Navigate to this folder: **/ceb_applications/Evercheck/EmployeeUploadFTP/**
@@ -18,7 +18,7 @@ Demo
 --
 **Step 1:** Navigate to this folder in AWS `evercheck-releasing-packages` 
  - Copy all the files in this folder:
- (Bucket) `**evercheck-releasing-packages\Demo\09-21-2021\Licenses\EmployeeUploadFTP**`
+ (Bucket) `**evercheck-releasing-packages\Demo\mm-dd-yyyy\Licenses\EmployeeUploadFTP**`
 
 **Step 2:** In the machines where the ProcessCustomFile process is running.
 - Navigate to this folder: **/ceb_applications/Evercheck/EmployeeUploadFTP/**
