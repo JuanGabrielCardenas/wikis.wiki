@@ -8,7 +8,7 @@ Production
 
 **Step 1:** Navigate to this folder in AWS `evercheck-releasing-packages` 
  - Copy all the files in this folder:
- (Bucket) `**evercheck-releasing-packages\Production\08-30-2021\ProcessCustomFile**`
+ (Bucket) `**evercheck-releasing-packages\Production\mm-dd-yyyy\ProcessCustomFile**`
 
 **Step 2:** In the machines where the ProcessCustomFile process is running.
 - Navigate to this folder: **/ceb_applications/Evercheck/ProcessCustomFile**
@@ -20,7 +20,7 @@ Demo
 --
 **Step 1:** Navigate to this folder in AWS `evercheck-releasing-packages` 
  - Copy all the files in this folder:
- (Buket) `**evercheck-releasing-packages\Demo\08-30-2021\ProcessCustomFile**`
+ (Buket) `**evercheck-releasing-packages\Demo\mm-dd-yyyy\ProcessCustomFile**`
 
 **Step 2:** In the machines where the ProcessCustomFile process is running.
 - Navigate to this folder: **/ceb_applications/Evercheck/ProcessCustomFile**
