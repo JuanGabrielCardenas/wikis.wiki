@@ -3,7 +3,7 @@ Cloud - Ansible
 
 #### Envars
 These are management by AWS secret Manager
-SECRET NAME: production/evercheck/licenses/api 
+SECRET NAME: production/evercheck/licenses/workers 
 stored: us-east-1 (in our main EC AWS account)
 If you need more information about this, [please read this guide](https://github.com/cebroker/ec-deployments/wiki/Update-Environment-Variables)
 
