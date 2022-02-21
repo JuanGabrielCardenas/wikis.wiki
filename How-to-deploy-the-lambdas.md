@@ -4,7 +4,11 @@
 Cloud
 
 #### Envars
-Install serverless(Please use the node version 12.16): `npm install -g serverless`
+Install serverless: 
+- Please use the node version 12.16
+- For serverless user 2.35.0 version
+
+`npm install -g serverless@2.35.0`
 
 Setup serverless with AWS credentials serverless `config credentials --provider aws --key <AWS_KEY> --secret <AWS_SECRET> --overwrite`
 
