@@ -25,29 +25,3 @@ API_PORT=
 ID_UPDATED=
 
 ```
-Production 
-------
-**Step 1**: In the path `ec-applications/queue-manager/hr-support/merge-employees` run these commands:
-
-~~~
-sh deploy.sh (production) workers [To run the workers]
-sh deploy.sh (production) arena [To run the Arena UI]
-~~~
-
-Demo 
-------
-**Step 1**: In the path `ec-applications/queue-manager/hr-support/merge-employees` run these commands:
-
-~~~
-sh deploy.sh (demo) workers [To run the workers]
-sh deploy.sh (demo) arena [To run the Arena UI]
-~~~
-
-Test 
-------
-**Step 1**: In the path `ec-applications/queue-manager/hr-support/merge-employees` run these commands:
-
-~~~
-sh deploy.sh (staging) workers [To run the workers]
-sh deploy.sh (staging) arena [To run the Arena UI]
-~~~
