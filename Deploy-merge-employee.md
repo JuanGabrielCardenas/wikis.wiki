@@ -30,38 +30,24 @@ Production
 **Step 1**: In the path `ec-applications/queue-manager/hr-support/merge-employees` run these commands:
 
 ~~~
-- sh deploy.sh (production) workers [To run the workers]
-- sh deploy.sh (production|demo|staging) arena [To run the Arena UI]
+sh deploy.sh (production) workers [To run the workers]
+sh deploy.sh (production) arena [To run the Arena UI]
 ~~~
 
+Demo 
+------
+**Step 1**: In the path `ec-applications/queue-manager/hr-support/merge-employees` run these commands:
 
-3. In the path `ec-applications/queue-manager/hr-support/merge-employees` Run these commands 
-```
+~~~
+sh deploy.sh (demo) workers [To run the workers]
+sh deploy.sh (demo) arena [To run the Arena UI]
+~~~
 
-- sh deploy.sh (production|demo|staging) arena [To run the Arena UI]
-```
-### Archive licenses 
-1. In the folder project, go to the path `ec-applications/queue-manager/hr-support/archive-licenses`. 
-2. Create `.env` file and complete these values. 
-```
-API_PORT=3001
-ARENA_APP_PORT=4001
-WORKERS_CONCURRENCY=5
-WORKERS_ATTEMPTS=4
-CRON_EXPRESSION_FIND_EMPLOYEES=
-CRON_EXPRESSION_NOTIFICATIONS=
-CRON_EXPRESSION_CALCULATE_STATUS=
-SLACK_WEBHOOK_URL=
-USER_NAME_HISTORY_TBO=
-CALCULATE_STATUS_ALL_EMPLOYEES=false
+Test 
+------
+**Step 1**: In the path `ec-applications/queue-manager/hr-support/merge-employees` run these commands:
 
-EMPLOYEE_NUMBERS=
-EMPLOYER_ID_SOURCE=
-EMPLOYER_ID_DESTINATION=
-```
-3. In the path `ec-applications/queue-manager/hr-support/archive-licenses` Run these commands 
-```
-- sh deploy.sh (production|demo|staging) workers [To run the workers]
-- sh deploy.sh (production|demo|staging) arena [To run the Arena UI]
-- sh deploy.sh (production|demo|staging) api [To run the APIs]
-```
+~~~
+sh deploy.sh (staging) workers [To run the workers]
+sh deploy.sh (staging) arena [To run the Arena UI]
+~~~
