@@ -8,20 +8,28 @@ Note: these projects need `node version 12`
 3. Clone [ec-applications](https://github.com/cebroker/ec-applications) repository.
 
 #### Envars
-In the folder project, go to the path `ec-applications/queue-manager/hr-support/merge-employees`. 
+In the folder project, go to the path `ec-applications/queue-manager/hr-support/common`. 
 Create `.env` file and complete these values:
 ```
-ARENA_APP_PORT=
-GET_EMPLOYEES_CONCURRENCY=
-MERGE_LICENSES_CONCURRENCY=
-MERGE_DOCUMENTS_CONCURRENCY=
-SEND_STATUS_CONCURRENCY= 
-ID_EMPLOYER_TARGET=
-ID_EMPLOYER_SOURCE_1=
-ID_EMPLOYER_SOURCE_2=
-NOTIFICATION_BATCH_LIMIT=
-SLACK_WEBHOOK_URL=
-API_PORT=
-ID_UPDATED=
+# Oracle
+HR_DB_USER=
+HR_DB_PASSWORD=
+HR_DB_HOST=
+HR_DB_SCHEMA=
+
+# PostHire MySql
+POSTHIRE_DB_HOST=
+POSTHIRE_DB_NAME=
+POSTHIRE_DB_USER=
+POSTHIRE_DB_PASSWORD=
+
+# Redis config
+REDIS_HOST=
+REDIS_PORT=
+REDIS_PASSWORD=
+REDIS_DB_INDEX=
+
+# Bull config
+REMOVE_ON_COMPLETE=true
 
 ```
