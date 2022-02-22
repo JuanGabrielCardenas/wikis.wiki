@@ -1,7 +1,3 @@
-#### Deployment type
-Cloud 
-
-
 Note: these projects need `node version 12`
 1. Go to the machine of **ec-merge-accounts**. 
 2. Go to the project folder with this command: `cd /var/www`. 
