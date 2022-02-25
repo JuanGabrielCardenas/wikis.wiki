@@ -1,3 +1,5 @@
+
+
 #### Deployment type
 On premises - Ansible
 
@@ -9,7 +11,7 @@ In this guide, you will find all the necessary steps to perform a deployment of 
 Production 
 ------
 **Step 1**: These are management by AWS secret Manager
-SECRET NAME: production/evercheck/licenses/worker 
+SECRET NAME: `production/evercheck/licenses/worker` 
 stored: us-east-1 (in our main EC AWS account)
 If you need more information about this, [please read this guide](https://github.com/cebroker/ec-deployments/wiki/Update-Environment-Variables)
 
@@ -24,7 +26,7 @@ ansible-playbook playbooks/application_deployment.yml -i production -e app_name=
 Demo
 --
 **Step 1**: These are management by AWS secret Manager
-SECRET NAME: demo/evercheck/licenses/worker 
+SECRET NAME: `demo/evercheck/licenses/worker` 
 stored: us-east-1 (in our main EC AWS account)
 If you need more information about this, [please read this guide](https://github.com/cebroker/ec-deployments/wiki/Update-Environment-Variables)
 
@@ -39,7 +41,7 @@ ansible-playbook playbooks/application_deployment.yml -i demo -e app_name=licens
 Test
 --
 **Step 1**: These are management by AWS secret Manager
-SECRET NAME: test/evercheck/licenses/worker 
+SECRET NAME: `test/evercheck/licenses/worker` 
 stored: us-east-1 (in our main EC AWS account)
 If you need more information about this, [please read this guide](https://github.com/cebroker/ec-deployments/wiki/Update-Environment-Variables)
 
