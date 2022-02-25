@@ -5,7 +5,7 @@ Cloud - Ansible
 `/ec-settings/api/.env`
 
 
-In this guide, you will find all the necessary steps to perform a deployment of **ECC Core API** to a specific environment. We have to ways to do it, based on how is configured the environment.
+In this guide, you will find all the necessary steps to perform a deployment of **Settings API** to a specific environment. We have to ways to do it, based on how is configured the environment.
 
 Production 
 ------
