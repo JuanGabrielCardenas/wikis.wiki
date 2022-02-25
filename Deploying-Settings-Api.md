@@ -13,6 +13,7 @@ Production
 SECRET NAME: `production/evercheck/ec-settings` 
 stored: us-east-1 (in our main EC AWS account)
 If you need more information about this, [please read this guide](https://github.com/cebroker/ec-deployments/wiki/Update-Environment-Variables)
+
 **Step 2**: Go to [ec-deployment](https://github.com/cebroker/ec-deployments) project and within the root folder of the project run this command:
 
 ~~~
@@ -27,6 +28,7 @@ Demo
 SECRET NAME: `demo/evercheck/ec-settings` 
 stored: us-east-1 (in our main EC AWS account)
 If you need more information about this, [please read this guide](https://github.com/cebroker/ec-deployments/wiki/Update-Environment-Variables)
+
 **Step 2**: Go to [ec-deployment](https://github.com/cebroker/ec-deployments) project and within the root folder of the project run this command:
 
 ~~~
@@ -41,6 +43,7 @@ Test
 SECRET NAME: `test/evercheck/ec-settings` 
 stored: us-east-1 (in our main EC AWS account)
 If you need more information about this, [please read this guide](https://github.com/cebroker/ec-deployments/wiki/Update-Environment-Variables)
+
 **Step 2**: Go to [ec-deployment](https://github.com/cebroker/ec-deployments) project and within the root folder of the project run this command:
 
 ~~~
