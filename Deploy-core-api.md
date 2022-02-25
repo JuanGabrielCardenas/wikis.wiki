@@ -1,11 +1,11 @@
 #### Deployment type
 Cloud - Ansible
 
-#### Envars
-These are management by AWS secret Manager
-SECRET NAME: production/evercheck/exclusions/core-api 
-stored: us-east-1 (in our main EC AWS account)
-If you need more information about this, [please read this guide](https://github.com/cebroker/ec-deployments/wiki/Update-Environment-Variables)
+#### The .env file of this service is located on:
+
+`/var/www/ec-exclusions/core-api/.env`
+
+In this guide, you will find all the necessary steps to perform a deployment of EC Exclusions Core Api to a specific environment. We have to ways to do it, based on how is configured the environment.
 
 Production 
 ------
