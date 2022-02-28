@@ -1,43 +1,55 @@
 
-
 #### Deployment type
-On premises - Ansible
+Cloud - Ansible
 
-#### Envars
-These are management by AWS secret Manager
-SECRET NAME: production/evercheck/workgroups-workers 
-stored: us-east-1 (in our main EC AWS account)
-If you need more information about this, [please read this guide](https://github.com/cebroker/ec-deployments/wiki/Update-Environment-Variables)
+### The .env file of this service is located on:
+`/ec-workgroups-api/.env`
+
 
 Production 
 ------
-**Step 1**: Go to [ec-deployment](https://github.com/cebroker/ec-deployments) project and within the root folder of the project run this command:
+**Step 1**: These are management by AWS secret Manager.
+SECRET NAME: `production/evercheck/workgroups-workers ` 
+stored: us-east-1 (in our main EC AWS account)
+If you need more information about this, [please read this guide](https://github.com/cebroker/ec-deployments/wiki/Update-Environment-Variables)
+
+**Step 2**: Go to [ec-deployment](https://github.com/cebroker/ec-deployments) project and within the root folder of the project run this command:
 
 ~~~
 ansible-playbook playbooks/application_deployment.yml -i production -e app_name=workgroups-workers -t deploy
 ~~~
 
-**Step 2**: Wait for Ansible to finish.
+**Step 3**: Wait for Ansible to finish.
 
 Demo
 --
-**Step 1**: Go to [ec-deployment](https://github.com/cebroker/ec-deployments) project and within the root folder of the project run this command:
+**Step 1**: These are management by AWS secret Manager.
+SECRET NAME: `demo/evercheck/workgroups-workers ` 
+stored: us-east-1 (in our main EC AWS account)
+If you need more information about this, [please read this guide](https://github.com/cebroker/ec-deployments/wiki/Update-Environment-Variables)
+
+**Step 2**: Go to [ec-deployment](https://github.com/cebroker/ec-deployments) project and within the root folder of the project run this command:
 
 ~~~
 ansible-playbook playbooks/application_deployment.yml -i demo -e app_name=workgroups-workers -t deploy
 ~~~
 
-**Step 2**: Wait for Ansible to finish.
+**Step 3**: Wait for Ansible to finish.
 
 Test
 --
-**Step 1**: Go to [ec-deployment](https://github.com/cebroker/ec-deployments) project and within the root folder of the project run this command:
+**Step 1**: These are management by AWS secret Manager.
+SECRET NAME: `test/evercheck/workgroups-workers ` 
+stored: us-east-1 (in our main EC AWS account)
+If you need more information about this, [please read this guide](https://github.com/cebroker/ec-deployments/wiki/Update-Environment-Variables)
+
+**Step 2**: Go to [ec-deployment](https://github.com/cebroker/ec-deployments) project and within the root folder of the project run this command:
 
 ~~~
 ansible-playbook playbooks/application_deployment.yml -i staging -e app_name=workgroups-workers -t deploy
 ~~~
 
-**Step 2**: Wait for Ansible to finish.
+**Step 3**: Wait for Ansible to finish.
 
 Manual
 -------
