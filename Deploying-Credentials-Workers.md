@@ -2,7 +2,7 @@
 Cloud - Ansible
 
 ### The .env file of this service is located on:
-`/ec-settings/workers/jobs/.env`
+`ec-licenses/workers/jobs/.env`
 
 Production 
 ------
