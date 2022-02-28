@@ -4,8 +4,8 @@ Cloud - Ansible
 ### The .env file of this service is located on:
 `/ec-licenses/workers/jobs/.env`
 
-
 In this guide, you will find all the necessary steps to perform a deployment of **Candidates Profiles Workers** to a specific environment. We have to ways to do it, based on how is configured the environment.
+
 Production 
 ------
 **Step 1**: These are management by AWS secret Manager.
